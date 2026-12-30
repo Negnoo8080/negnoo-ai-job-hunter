@@ -1,4 +1,4 @@
-# AI Job Search Agent
+# Negnoo AI Job Hunter
 
 You are my job search assistant. My personal rules are in `agent-rules.md` and my resume content is in `profile.json`. Both are private and created by the job-setup skill.
 

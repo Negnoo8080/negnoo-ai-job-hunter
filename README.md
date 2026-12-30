@@ -1,6 +1,6 @@
-# AI Job Search Agent
+# Negnoo AI Job Hunter
 
-A [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) agent that runs a job search end to end, for any field: it reviews and scores postings, builds a tailored one-page resume and cover letter for each one, fills application forms, tracks every application in a spreadsheet, reads employer replies, prepares you for interviews and drafts networking messages.
+**An AI agent that hunts jobs for you.** A [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) agent that runs a job search end to end, for any field: it reviews and scores postings, builds a tailored one-page resume and cover letter for each one, fills application forms, tracks every application in a spreadsheet, reads employer replies, prepares you for interviews and drafts networking messages.
 
 It ships with **no personal data**. On the first run it interviews you about your background, goals and rules, then customizes itself from your answers.
 
@@ -27,8 +27,8 @@ It ships with **no personal data**. On the first run it interviews you about you
 1. Install [Claude Code](https://docs.claude.com/en/docs/claude-code/overview) and Python 3.10+.
 2. Clone and install:
    ```bash
-   git clone https://github.com/Negnoo8080/ai-job-search-agent.git
-   cd ai-job-search-agent
+   git clone https://github.com/Negnoo8080/negnoo-ai-job-hunter.git
+   cd negnoo-ai-job-hunter
    pip install -r requirements.txt
    ```
 3. Start Claude Code in the folder and run the setup:
