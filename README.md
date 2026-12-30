@@ -4,6 +4,8 @@
 
 It ships with **no personal data**. On the first run it interviews you about your background, goals and rules, then customizes itself from your answers.
 
+> ⭐️ **If this helps your job search, give it a star!** It helps other job seekers find it too.
+
 ## What it does
 
 | Skill | What happens |
