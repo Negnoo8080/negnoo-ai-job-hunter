@@ -1,0 +1,84 @@
+{
+  "_readme": "Template. Run /job-setup and the agent fills this in with you and saves it as profile.json (kept private by .gitignore). Every [bracket] is something to replace. Text may use <b>bold</b> and <i>italics</i>.",
+
+  "name": "[Your Full Name]",
+  "file_prefix": "[First_Last]",
+  "contact": {
+    "location": "[City, Province or State]",
+    "phone": "[Phone number, or leave empty to keep it off the resume]",
+    "email": "[you@example.com]",
+    "links": [
+      {"label": "[linkedin.com/in/your-name]", "url": "[https://linkedin.com/in/your-name]"},
+      {"label": "[github.com/your-name]", "url": "[https://github.com/your-name]"},
+      {"label": "Portfolio", "url": "[https://your-portfolio.example]"}
+    ]
+  },
+
+  "target": {
+    "looking_for": "[a 4-month Summer 2027 software development internship]",
+    "must_mention": ["[Summer 2027]"],
+    "wrong_terms": ["[Fall 2026]", "[Winter 2028]"]
+  },
+
+  "summary": "[One or two sentences: who you are and what you do now.] Available for {looking_for}. [A few honest soft skills.]",
+  "_summary_note": "{looking_for} is replaced by the chosen track's looking_for text, so one summary works for every kind of role.",
+
+  "sections": [
+    ["SUMMARY", "summary"],
+    ["EDUCATION", "education"],
+    ["SKILLS", "skills"],
+    ["WORK EXPERIENCE", "experience"],
+    ["PROJECTS", "projects"],
+    ["CERTIFICATIONS", "certifications"]
+  ],
+
+  "education": [
+    {
+      "title": "[Program or degree name]",
+      "right": "[Expected Graduation: Month Year]",
+      "subtitle": "[Credential | School, City]",
+      "subright": "[In progress or Completed]",
+      "bullets": ["<b>Relevant courses:</b> [Course 1, Course 2, Course 3]"]
+    }
+  ],
+
+  "skills": {
+    "main": ["[Skill group, e.g. Programming]", "[Skill 1, Skill 2, Skill 3]"],
+    "tools": ["[Tools]", "[Tool 1, Tool 2, Tool 3]"]
+  },
+
+  "experience": [
+    {
+      "key": "job1",
+      "company": "[Company Name]",
+      "dates": "[Month Year to Present]",
+      "title": "[Job Title]",
+      "location": "[City, Province or State (Remote/Hybrid)]",
+      "bullets": [
+        "[Action verb + what you did + tools + result. Only true facts and real numbers.]",
+        "[Second achievement]",
+        "[Third achievement]"
+      ]
+    }
+  ],
+
+  "projects": {
+    "project1": "<b>[Project Name]</b>: [What you built, with which tools, and the result.]",
+    "project2": "<b>[Project Name]</b>: [What you built, with which tools, and the result.]"
+  },
+
+  "certifications": ["<b>[Certificate name]</b> ([Issuer]): [Completed Month Year or In progress]."],
+
+  "tracks": {
+    "general": {
+      "looking_for": "[a 4-month Summer 2027 internship]",
+      "skills": ["main", "tools"],
+      "projects": ["project1", "project2"],
+      "experience_order": {"job1": [0, 1, 2]}
+    }
+  },
+
+  "never_claim": ["[A skill or tool you must never claim, e.g. Kubernetes]"],
+
+  "transcript_pdf": ""
+}
